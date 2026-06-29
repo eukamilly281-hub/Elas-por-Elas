@@ -16,6 +16,6 @@ Ao longo do desenvolvimento, aprendemos a estruturar páginas, organizar conteú
 
 Essa atividade foi muito interessante porque nos mostrou que criar um site não é algo tão complicado quanto imaginávamos. Foi uma experiência diferente, inovadora e muito enriquecedora, que despertou ainda mais nosso interesse pela programação e pelo desenvolvimento web. Além de aprender novas habilidades, conseguimos desenvolver um projeto que valoriza mulheres que transformaram a história da ciência e da tecnologia.
 
-#Link do projeto#
+Link do projeto
 
 https://museutech-dnwxxxys.manus.space/
