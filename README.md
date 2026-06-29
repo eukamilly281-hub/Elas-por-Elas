@@ -15,3 +15,6 @@ Durante o Módulo 2 – Computação em Nuvem (HTML e CSS), aprendemos a desenvo
 Ao longo do desenvolvimento, aprendemos a estruturar páginas, organizar conteúdos, inserir imagens e aplicar estilos utilizando CSS. Também percebemos como pequenos detalhes de design fazem diferença para tornar um site mais bonito e agradável.
 
 Essa atividade foi muito interessante porque nos mostrou que criar um site não é algo tão complicado quanto imaginávamos. Foi uma experiência diferente, inovadora e muito enriquecedora, que despertou ainda mais nosso interesse pela programação e pelo desenvolvimento web. Além de aprender novas habilidades, conseguimos desenvolver um projeto que valoriza mulheres que transformaram a história da ciência e da tecnologia.
+
+###Link do projeto
+https://museutech-dnwxxxys.manus.space/
